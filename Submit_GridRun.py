@@ -50,7 +50,7 @@ REPO = os.path.dirname(os.path.abspath(__file__))
 # ===========================================================================
 
 # --- what to call this run, and where it goes ------------------------------
-RUN_NAME = "N1e6_PPISN_HENDRIKS_M15"
+RUN_NAME = "N1e6_PPISN_HENDRIKS_M10_2.0"
 # Leave as None to use output_root from your cluster profile.
 OUTPUT_ROOT = None
 
@@ -89,7 +89,7 @@ GRID_FILE = None
 # --- resources per array task ----------------------------------------------
 # One task evolves N_BINARIES/N_BATCHES systems. Time it on a small run first:
 # submit with N_BINARIES=1000, N_BATCHES=1 and look at the log.
-MAINRUN_WALLTIME = "0-06:00:00"
+MAINRUN_WALLTIME = "0-08:00:00"
 MAINRUN_MEMORY = "4G"
 
 # --- which stages to submit -------------------------------------------------
@@ -97,11 +97,11 @@ RUN_MAINRUN = True
 RUN_POSTPROCESSING = True
 RUN_COSMIC_INTEGRATION = True
 
-PP_WALLTIME = "0-03:00:00"
+PP_WALLTIME = "0-08:00:00"
 PP_MEMORY = "4G"
 
-CI_WALLTIME = "0-03:00:00"
-CI_MEMORY = "16G"
+CI_WALLTIME = "0-08:00:00"
+CI_MEMORY = "4G"
 # Arguments to FastCosmicIntegration.py. Defaults are the van Son et al. (2022)
 # best-fit metallicity-specific star formation history.
 CI_ARGS = ("--weight mixture_weight --zstep 0.01 --sens O3 "
